@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1f4ef"><link rel="icon" href="data:,"><title>街境 · 光照实验室 | Preview v3</title>  <script type="module" crossorigin src="./assets/index-Dy4XV_hk.js"></script>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f1f4ef"><link rel="icon" href="data:,"><title>街境 · 光照实验室 | Preview v3</title>  <script type="module" crossorigin src="./assets/index-BtPkxsvr.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-BSUq_qju.css">
 </head>
 <body>
@@ -21,6 +21,15 @@
 <aside id="panel">
 <div class="panel-title"><span>光照与阴影</span><span class="tag">BOTW 思路</span></div>
 <p class="intro">真实捕获环境颜色，观察光如何连接街区。</p>
+<div class="section-label">✦ <span>黄昏公主 · SDR Bloom</span></div>
+<div class="control-row"><label for="tp-bloom">启用光晕</label><input id="tp-bloom" type="checkbox"></div>
+<label class="slider-label">亮部阈值 <output id="tp-threshold-value">50%</output></label><input id="tp-threshold" type="range" min="0" max="0.95" step="0.01" value="0.5">
+<label class="slider-label">光晕半径 <output id="tp-radius-value">64</output></label><input id="tp-radius" type="range" min="0" max="192" step="4" value="64">
+<label class="slider-label">叠加强度 <output id="tp-strength-value">65%</output></label><input id="tp-strength" type="range" min="0" max="1.5" step="0.05" value="0.65">
+<div class="control-row"><label for="tp-mode">混合模式</label><select id="tp-mode"><option value="screen">柔和 Screen</option><option value="add">加法 Add</option></select></div>
+<div class="control-row"><label for="tp-tint">光晕颜色</label><input id="tp-tint" type="color" value="#ffffff"></div>
+<div class="control-row"><label for="tp-view">观察中间结果</label><select id="tp-view"><option value="final">最终合成</option><option value="bright">亮部提取 · 1/2</option><option value="blur">低分辨率光晕 · 1/4</option></select></div>
+<p class="intro" id="tp-status">关闭时原画不变。启用后仅对主画面显示色执行后处理。</p>
 <div class="section-label">☁ <span>统一环境 · 天气</span></div>
 <div class="control-row"><label for="weather-mode">天气预设</label><select id="weather-mode"><option value="clear">晴天</option><option value="cloudy">多云</option><option value="rain">下雨</option><option value="snow">下雪</option></select></div>
 <label class="slider-label">降水强度 <output id="weather-intensity-value">100%</output></label><input id="weather-intensity" type="range" min="0" max="1" step="0.05" value="1">
@@ -96,4 +105,5 @@
 <div id="loading"><span class="loader"></span><strong>正在构建城市瓦片</strong><small>程序化 Mesh · 本地生成</small></div>
 <div id="error" hidden></div>
 </body></html>
+
 
